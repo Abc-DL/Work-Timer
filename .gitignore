@@ -1,0 +1,28 @@
+# Gradle and Kotlin build state
+.gradle/
+.kotlin/
+build/
+**/build/
+
+# Local configuration and IDE files
+local.properties
+*.iml
+.idea/
+*.hprof
+
+# Native build outputs
+.cxx/
+.externalNativeBuild/
+
+# Packaging and CI output
+dist/
+captures/
+*.apk
+*.aab
+*.ap_
+
+# Signing material and OS files
+*.jks
+*.keystore
+.DS_Store
+Thumbs.db

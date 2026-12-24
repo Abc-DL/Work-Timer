@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">课题组打卡计时</string>
+    <string name="widget_name">课题组打卡计时</string>
+    <string name="widget_description">轻点卡片记录上下班，自动按当日工时额度推算预计下班时间。</string>
+
+    <string name="widget_date_placeholder">日期</string>
+    <string name="widget_badge_standard">13h 标准</string>
+    <string name="widget_badge_twelve">12h 额度</string>
+    <string name="widget_action_open_app">设置/历史</string>
+    <string name="widget_action_clock_in">上班打卡</string>
+    <string name="widget_action_clock_out">记下班</string>
+    <string name="widget_action_details">查看详情</string>
+
+    <string name="widget_primary_clock_in">点击记录上班</string>
+    <string name="widget_subtitle_default">今日要求 13h · 点击自动推算下班时间</string>
+    <string name="widget_subtitle_clock_in">今日要求 %1$dh · 点击自动推算下班时间</string>
+    <string name="widget_primary_clock_out">%1$s 可下班</string>
+    <string name="widget_subtitle_clocked_in">上班 %1$s · 不点晚卡默认按此时间记录</string>
+    <string name="widget_primary_completed">已下班 %1$s</string>
+    <string name="widget_subtitle_completed">上班 %1$s · 共 %2$s</string>
+
+    <string name="toast_clocked_in">已记录上班，预计 %1$s 下班</string>
+    <string name="toast_clocked_out">已记录实际下班时间</string>
+    <string name="toast_ignored_misclick">刚打过早卡，如需修改请点右上角进入App</string>
+    <string name="toast_already_completed">今日已下班，点击小组件查看详情</string>
+</resources>

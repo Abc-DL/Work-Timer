@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- All meaningful artwork stays inside the 66dp adaptive-icon safe circle. -->
+    <path
+        android:fillColor="@color/launcher_clock_face"
+        android:pathData="M50,25C63.807,25 75,36.193 75,50C75,63.807 63.807,75 50,75C36.193,75 25,63.807 25,50C25,36.193 36.193,25 50,25Z" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="@color/launcher_clock_ring"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="4"
+        android:pathData="M50,25C63.807,25 75,36.193 75,50C75,63.807 63.807,75 50,75C36.193,75 25,63.807 25,50C25,36.193 36.193,25 50,25Z" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="@color/launcher_clock_tick"
+        android:strokeLineCap="round"
+        android:strokeWidth="1.9"
+        android:pathData="M50,31.5L50,34.2M67.6,50L64.9,50M50,68.5L50,65.8M32.4,50L35.1,50" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="@color/launcher_clock_hour"
+        android:strokeLineCap="round"
+        android:strokeWidth="4"
+        android:pathData="M50,50L40.5,43.4" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="@color/launcher_clock_minute"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.6"
+        android:pathData="M50,50L64.4,41.7" />
+    <path
+        android:fillColor="@color/launcher_clock_hub"
+        android:pathData="M50,46.8C51.767,46.8 53.2,48.233 53.2,50C53.2,51.767 51.767,53.2 50,53.2C48.233,53.2 46.8,51.767 46.8,50C46.8,48.233 48.233,46.8 50,46.8Z" />
+
+    <!-- Completion badge, tucked into the lower-right of the clock. -->
+    <path
+        android:fillColor="@color/launcher_check_halo"
+        android:pathData="M66,55.6C72.296,55.6 77.4,60.704 77.4,67C77.4,73.296 72.296,78.4 66,78.4C59.704,78.4 54.6,73.296 54.6,67C54.6,60.704 59.704,55.6 66,55.6Z" />
+    <path
+        android:fillColor="@color/launcher_check_fill"
+        android:strokeColor="@color/launcher_check_stroke"
+        android:strokeWidth="1.1"
+        android:pathData="M66,57.6C71.191,57.6 75.4,61.809 75.4,67C75.4,72.191 71.191,76.4 66,76.4C60.809,76.4 56.6,72.191 56.6,67C56.6,61.809 60.809,57.6 66,57.6Z" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="@color/launcher_check_mark"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2.8"
+        android:pathData="M61.9,67.2L65,70.3L70.4,64" />
+</vector>
